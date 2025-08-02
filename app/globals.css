@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* define a custom class using @apply */
+.fancy-heading {
+  @apply text-2xl font-bold text-red-500;
+}
